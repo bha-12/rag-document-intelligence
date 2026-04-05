@@ -1,0 +1,57 @@
+### Question 1 — Companies
+GET http://localhost:8081/rag/ask?question=What companies has this person worked at?
+
+<> 2026-04-02T211419.200.json
+<> 2026-04-02T210937.200.json
+<> 2026-04-01T215910.200.json
+
+### Question 2 — Tech Stack
+GET http://localhost:8081/rag/ask?question=What is the tech stack of this person?
+
+<> 2026-04-01T220024.200.json
+
+### Question 3 — Years of experience
+GET http://localhost:8081/rag/ask?question=How many years of experience does this person have?
+
+<> 2026-04-01T220101.200.json
+
+### Question 4 — Security knowledge
+GET http://localhost:8081/rag/ask?question=Does this person know about secure login systems?
+
+<> 2026-04-01T220134.200.json
+
+### Question 5 — Most recent role
+GET http://localhost:8081/rag/ask?question=What is this persons most recent job role and responsibilities?
+
+<> 2026-04-01T220217.200.json
+
+
+
+### Re-ingest with smart chunking
+POST http://localhost:8081/rag/ingest
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="Bharat_updated_resume.pdf"
+Content-Type: application/pdf
+
+< /Users/bharatdronamraju/Downloads/Bharat_updated_resume.pdf
+
+--boundary--
+
+###
+GET http://localhost:8081/rag/ask?question=List all organizations vendors and clients mentioned in this resume?
+
+###
+GET http://localhost:8081/rag/ask?question=Who are the employers and clients in this document?
+
+###
+GET http://localhost:8081/rag/ask?question=List complete work history as a table with period employer client role and technologies
+
+
+
+<> 2026-04-02T213519.200.json
+<> 2026-04-02T212442.200.json
+<> 2026-04-02T212348.200.json
+<> 2026-04-02T211835.200.txt
+<> 2026-04-01T234555.200.txt
